@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 343 >>
+stream
+BT /F1 9 Tf
+72 700 Td (Reported W-2 Wages 85393.68 0.00 0.00 86142.22) Tj
+72 680 Td (85393.68 10400.72) Tj
+72 660 Td (C 93.60) Tj
+72 650 Td (D 6020.35) Tj
+72 640 Td (DD 9914.64) Tj
+72 630 Td (184.02 UI/WF/SWF) Tj
+72 620 Td (303.83 FLI) Tj
+72 610 Td (22-2344464 XXX-XX-9496) Tj
+72 600 Td (NJ 222344464/000 86142.22) Tj
+72 590 Td (3710.12) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000635 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+705
+%%EOF

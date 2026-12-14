@@ -1,0 +1,12 @@
+.idea
+.vscode
+.DS_Store
+.env
+.env.*
+!.env.example
+storage
+tmp
+app/services/testdata/2025 W2.pdf
+app/services/testdata/_out/
+app/services/testdata/.simpletax-preprocess.pdf
+simpletax.exe
